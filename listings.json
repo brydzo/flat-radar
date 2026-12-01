@@ -896,22 +896,6 @@
     "thumbnail": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjRzaXducXJ2czdrYS1BUEwiLCJ3IjpbeyJmbiI6ImVudmZxcWUxYXk0azEtQVBMIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.bTWGbjfdlDrdTIq8y9LBxpVAviHGLubSKPI7Xw0yKxE/image"
   },
   {
-    "id": "68691081",
-    "district": "Wełnowiec",
-    "city": "Katowice",
-    "street": "Słoneczna",
-    "price": 450000,
-    "area": 61.73,
-    "rooms": 3,
-    "adminFee": 0,
-    "condition": "Do zamieszkania",
-    "firstListed": "2026-11-30",
-    "title": "Komfortowy układ | blok po termomodernizacji",
-    "otodomUrl": "https://www.otodom.pl/pl/oferta/komfortowy-uklad-blok-po-termomodernizacji-ID4EdGF",
-    "olxUrl": "",
-    "thumbnail": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InF4YzBra2ltemlleDEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.f_g1KcS9HcD63XYZ5RKsqaGLVImAWzJJoZGZAE2GWEU/image"
-  },
-  {
     "id": "68690707",
     "district": "Wełnowiec",
     "city": "Katowice",
@@ -1742,6 +1726,22 @@
     "otodomUrl": "https://www.otodom.pl/pl/oferta/2-pokojowe-mieszkanie-45m2-balkon-bez-prowizji-ID4x70v",
     "olxUrl": "",
     "thumbnail": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Im5zcnB6aW84aGc4cjItRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.-LtP1DQE4qQCEuHbbac3Jaekuup0IrR5NMI51EeI5jY/image"
+  },
+  {
+    "id": "66995136",
+    "district": "Wełnowiec",
+    "city": "Katowice",
+    "street": "ul. Jana Mikusińskiego",
+    "price": 472880,
+    "area": 41.12,
+    "rooms": 2,
+    "adminFee": 0,
+    "condition": "Do zamieszkania",
+    "firstListed": "2025-07-02",
+    "title": "2-pokojowe mieszkanie 41m2 + balkon",
+    "otodomUrl": "https://www.otodom.pl/pl/oferta/2-pokojowe-mieszkanie-41m2-balkon-ID4x6uI",
+    "olxUrl": "",
+    "thumbnail": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InpvMmMxc2J2NW9mcTItRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.qW8Mdtk7WwzR_raEE9WvRK3hZUZb9hYVE9JXG1x8M-Y/image"
   },
   {
     "id": "68691039",
