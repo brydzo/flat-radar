@@ -624,6 +624,22 @@
     "thumbnail": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImQxYWRtOWxkNWx6bzMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.rmWnIf5ygE-vgiqGwDSipVJ9lU-YLpwlTo763clBQQU/image"
   },
   {
+    "id": "68695227",
+    "district": "Os. Witosa",
+    "city": "Katowice",
+    "street": "ul. Obroki",
+    "price": 459000,
+    "area": 48.0,
+    "rooms": 2,
+    "adminFee": 0,
+    "condition": "Do zamieszkania",
+    "firstListed": "2026-12-01",
+    "title": "2 pokoje | gotowe do wprowadzenia | parking za szlabanem | os. Witosa",
+    "otodomUrl": "https://www.otodom.pl/pl/oferta/2-pokoje-gotowe-do-wprowadzenia-parking-za-szlabanem-os-witosa-ID4EeLx",
+    "olxUrl": "",
+    "thumbnail": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjFuMWp0MGJydzM2eC1BUEwiLCJ3IjpbeyJmbiI6ImVudmZxcWUxYXk0azEtQVBMIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.74H2bKpP66voUf0pURVlP6XPXwwQIUYDzxvZyjP6XPE/image"
+  },
+  {
     "id": "68690763",
     "district": "Os. Witosa",
     "city": "Katowice",
@@ -718,22 +734,6 @@
     "otodomUrl": "https://www.otodom.pl/pl/oferta/duze-dwa-pokoje-os-witosa-ID4DVjJ",
     "olxUrl": "",
     "thumbnail": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImE3Y3VjNjF6YjRhei1FQ09TWVNURU0iLCJ3IjpbeyJmbiI6ImVudmZxcWUxYXk0azEtQVBMIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.9eQUnhk5VzUdVkt3WRpuDkw7ka0Uwu5e_XRl8Byhx0g/image"
-  },
-  {
-    "id": "68622311",
-    "district": "Os. Witosa",
-    "city": "Katowice",
-    "street": "Obroki",
-    "price": 459000,
-    "area": 48.0,
-    "rooms": 2,
-    "adminFee": 0,
-    "condition": "Do zamieszkania",
-    "firstListed": "2026-11-11",
-    "title": "Obroki 55c, 48m W Pełni Umeblowane!",
-    "otodomUrl": "https://www.otodom.pl/pl/oferta/obroki-55c-48m-w-pelni-umeblowane-ID4DWNt",
-    "olxUrl": "",
-    "thumbnail": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImlkcmY5dDl5NTNzcTEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.DljPx9x8su3ltddclQDqYT9Q7fxmcv9vQGeqY3LU1As/image"
   },
   {
     "id": "68615337",
