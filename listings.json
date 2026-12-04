@@ -784,22 +784,6 @@
     "thumbnail": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjI5MmxkMWo1NXY0by1BUEwiLCJ3IjpbeyJmbiI6ImVudmZxcWUxYXk0azEtQVBMIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.hsO5sxfwT0628xpZzIfgwypZbklm_6Eqojbdfk3joFo/image"
   },
   {
-    "id": "68539902",
-    "district": "Os. Witosa",
-    "city": "Katowice",
-    "street": "ul. Walerego Sławka",
-    "price": 445000,
-    "area": 59.34,
-    "rooms": 3,
-    "adminFee": 0,
-    "condition": "Do zamieszkania",
-    "firstListed": "2026-10-18",
-    "title": "Prywatny parking/Nowoczesna elewacja/Niski czynsz/Loggia",
-    "otodomUrl": "https://www.otodom.pl/pl/oferta/prywatny-parking-nowoczesna-elewacja-niski-czynsz-loggia-ID4DAmi",
-    "olxUrl": "",
-    "thumbnail": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Im1wb2xhNjRzdzNrZTMtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.v3OSraxnvnyKa0j5WVgaGToA0q0IX9uCo-HhOOB1PTM/image"
-  },
-  {
     "id": "68299924",
     "district": "Os. Witosa",
     "city": "Katowice",
@@ -846,6 +830,22 @@
     "otodomUrl": "https://www.otodom.pl/pl/oferta/3-pokojowe-mieszkanie-z-opcja-czwartego-w-katowicach-ul-klimczoka-4-23-ID4BMVe",
     "olxUrl": "",
     "thumbnail": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjRzaXducXJ2czdrYS1BUEwiLCJ3IjpbeyJmbiI6ImVudmZxcWUxYXk0azEtQVBMIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.bTWGbjfdlDrdTIq8y9LBxpVAviHGLubSKPI7Xw0yKxE/image"
+  },
+  {
+    "id": "68705943",
+    "district": "Wełnowiec",
+    "city": "Katowice",
+    "street": "prof. Jana Mikusińskiego",
+    "price": 452592,
+    "area": 40.41,
+    "rooms": 2,
+    "adminFee": 0,
+    "condition": "Do zamieszkania",
+    "firstListed": "2026-12-04",
+    "title": "Nowe 2 pokoje Blisko Silesia City Center/ Przy Parku Śląskim |",
+    "otodomUrl": "https://www.otodom.pl/pl/oferta/nowe-2-pokoje-blisko-silesia-city-center-przy-parku-slaskim-ID4Ehyn",
+    "olxUrl": "",
+    "thumbnail": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImpxeXUybWp5dThiMi1FQ09TWVNURU0iLCJ3IjpbeyJmbiI6ImVudmZxcWUxYXk0azEtQVBMIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.DOQBKYqsOjkK54-k6z22M1d0Xw7-mNFfBPO4il8Zsug/image"
   },
   {
     "id": "68698634",
@@ -1684,7 +1684,7 @@
     "district": "Os. Paderewskiego",
     "city": "Katowice",
     "street": "Sowińskiego",
-    "price": 427900,
+    "price": 419000,
     "area": 49.9,
     "rooms": 3,
     "adminFee": 0,
