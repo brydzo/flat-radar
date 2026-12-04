@@ -784,22 +784,6 @@
     "thumbnail": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Im1wb2xhNjRzdzNrZTMtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.v3OSraxnvnyKa0j5WVgaGToA0q0IX9uCo-HhOOB1PTM/image"
   },
   {
-    "id": "68342405",
-    "district": "Os. Witosa",
-    "city": "Katowice",
-    "street": "",
-    "price": 300000,
-    "area": 42.0,
-    "rooms": 2,
-    "adminFee": 0,
-    "condition": "Do zamieszkania",
-    "firstListed": "2026-08-24",
-    "title": "Wyremontowane 2pok mieszkanie Katowice",
-    "otodomUrl": "https://www.otodom.pl/pl/oferta/wyremontowane-2pok-mieszkanie-katowice-ID4CKYR",
-    "olxUrl": "",
-    "thumbnail": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InZsNnY0ZTNwNzZyZDItRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.NAg8bEd-6VcGheOKHsSsy7ot-JnIcA-nrfwEpz5yKKE/image"
-  },
-  {
     "id": "68299924",
     "district": "Os. Witosa",
     "city": "Katowice",
@@ -1472,22 +1456,6 @@
     "thumbnail": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Im41OHNuZ29kNHFrNzMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.s-Qwz__ZSOE2tDoa8xybUSZUKIrJWtCHll7RkhYCbJM/image"
   },
   {
-    "id": "68442286",
-    "district": "Wełnowiec",
-    "city": "Katowice",
-    "street": "",
-    "price": 499700,
-    "area": 62.9,
-    "rooms": 3,
-    "adminFee": 0,
-    "condition": "Do zamieszkania",
-    "firstListed": "2026-09-21",
-    "title": "Słoneczne 3 pokoje 62,9 m² z balkonem | Józefowiec",
-    "otodomUrl": "https://www.otodom.pl/pl/oferta/sloneczne-3-pokoje-62-9-m-z-balkonem-jozefowiec-ID4DaXQ",
-    "olxUrl": "",
-    "thumbnail": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImhybGdjbTVwZnlvYS1FQ09TWVNURU0iLCJ3IjpbeyJmbiI6ImVudmZxcWUxYXk0azEtQVBMIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.XE4S1-DiFug4hn6czhgRMU3HRK5mDHOF4wSMKscA1W8/image"
-  },
-  {
     "id": "68424333",
     "district": "Wełnowiec",
     "city": "Katowice",
@@ -1908,7 +1876,7 @@
     "district": "Klimzowiec",
     "city": "Chorzów",
     "street": "ul. Krzywa",
-    "price": 299999,
+    "price": 280000,
     "area": 44.9,
     "rooms": 2,
     "adminFee": 0,
