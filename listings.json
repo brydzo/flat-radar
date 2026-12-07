@@ -10,10 +10,10 @@
     "adminFee": 0,
     "condition": "Do zamieszkania",
     "firstListed": "2026-12-07",
-    "title": "Dwustronne| 2 pokoje |Balkon |Przy Parku Śl. i Ucz",
-    "otodomUrl": "https://www.otodom.pl/pl/oferta/dwustronne-2-pokoje-balkon-przy-parku-sl-i-ucz-ID4EjSx",
+    "title": "Dwustronne| Balkon | Blisko Parku Śl. | Możliwość",
+    "otodomUrl": "https://www.otodom.pl/pl/oferta/dwustronne-balkon-blisko-parku-sl-mozliwosc-ID4EjSx",
     "olxUrl": "",
-    "thumbnail": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjJ4enkxN3VzMHF6eTEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.kZPiUl21oIK26LOqvPGrTPAQUTvd8xLb2U4xgecdF_4/image"
+    "thumbnail": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InA3b2FpM2U3Y2NwMDEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.WfqwrHda3fZLxbv8qpnQ78UQkOtJIh_n1Qgs3M28Lu8/image"
   },
   {
     "id": "68711087",
@@ -1728,6 +1728,22 @@
     "thumbnail": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InpvMmMxc2J2NW9mcTItRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.qW8Mdtk7WwzR_raEE9WvRK3hZUZb9hYVE9JXG1x8M-Y/image"
   },
   {
+    "id": "68715018",
+    "district": "Os. Paderewskiego",
+    "city": "Katowice",
+    "street": "Sowińskiego",
+    "price": 405000,
+    "area": 50.5,
+    "rooms": 3,
+    "adminFee": 0,
+    "condition": "Do zamieszkania",
+    "firstListed": "2026-12-07",
+    "title": "3 pokojowe mieszkanie na os Paderewskiego",
+    "otodomUrl": "https://www.otodom.pl/pl/oferta/3-pokojowe-mieszkanie-na-os-paderewskiego-ID4EjUK",
+    "olxUrl": "",
+    "thumbnail": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImdwZjV3Z3RmZm02ZjEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.4etsq3KJUaLOUhZtjLAX6Sz-zd3Lce4_KpGyNXwKJAI/image"
+  },
+  {
     "id": "68703953",
     "district": "Os. Paderewskiego",
     "city": "Katowice",
@@ -1872,22 +1888,6 @@
     "thumbnail": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjZmc3Y3aGNsZDVjajMtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.pSqHH3qLn9t_N1mRj2ecPxGMhos8Ai5cE7Hzjy4IieE/image"
   },
   {
-    "id": "68598128",
-    "district": "Os. Paderewskiego",
-    "city": "Katowice",
-    "street": "Sowińskiego",
-    "price": 429000,
-    "area": 50.5,
-    "rooms": 3,
-    "adminFee": 0,
-    "condition": "Do zamieszkania",
-    "firstListed": "2026-11-03",
-    "title": "3 pokojowe mieszkanie na os Paderewskiego",
-    "otodomUrl": "https://www.otodom.pl/pl/oferta/3-pokojowe-mieszkanie-na-os-paderewskiego-ID4DPwq",
-    "olxUrl": "",
-    "thumbnail": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImIwbWRnb2I4dnE4NjMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.KOfN9Dov5fFUNRm-6zSCH2rnPBxuwbCbnxjuAhGHQnY/image"
-  },
-  {
     "id": "68558597",
     "district": "Os. Paderewskiego",
     "city": "Katowice",
@@ -1902,6 +1902,22 @@
     "otodomUrl": "https://www.otodom.pl/pl/oferta/gotowiec-inwestycyjny-5-pokoi-os-paderewskieg-ID4DFdP",
     "olxUrl": "",
     "thumbnail": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjRjajU1YmhhbHo4OC1FQ09TWVNURU0iLCJ3IjpbeyJmbiI6ImVudmZxcWUxYXk0azEtQVBMIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.nXqEGtLVEh5vw5b2vilGkvpHRSph4c8lwqsYaudyYeY/image"
+  },
+  {
+    "id": "68203754",
+    "district": "Os. Paderewskiego",
+    "city": "Katowice",
+    "street": "ul. Władysława Orkana",
+    "price": 459000,
+    "area": 47.0,
+    "rooms": 3,
+    "adminFee": 0,
+    "condition": "Do zamieszkania",
+    "firstListed": "2026-07-12",
+    "title": "3 pokoje na zielonym Brynowie | Nowa cena | Bez prowizji",
+    "otodomUrl": "https://www.otodom.pl/pl/oferta/3-pokoje-na-zielonym-brynowie-nowa-cena-bez-prowizji-ID4CaUy",
+    "olxUrl": "",
+    "thumbnail": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InpsdmJmeXN0NHd3MjItQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.1sMjaNrBk3NeQsdGHXTsPJsFi0ip3s_PQLt-5VNOOD0/image"
   },
   {
     "id": "66734728",
