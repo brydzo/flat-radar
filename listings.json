@@ -717,7 +717,7 @@
     "title": "Umeblowane mieszkanie 3 pokoje z balkonem | Katowice Os Witosa",
     "otodomUrl": "https://www.otodom.pl/pl/oferta/umeblowane-mieszkanie-3-pokoje-z-balkonem-katowice-os-witosa-ID4E95G",
     "olxUrl": "",
-    "thumbnail": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImhtZ2JkdDM1Z25wazItRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.nzDlqqxI7vKSiAz-dNbittJ7Jw5wM9NXpo_phfLs0BM/image"
+    "thumbnail": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjAxc2g4ZHUxdnhveTEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.oqmlRE3Tr-3iOya3Nfj1fbllW1qwN2Wk3GiAiyOvVys/image"
   },
   {
     "id": "68671051",
@@ -1552,22 +1552,6 @@
     "thumbnail": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InNmNWxrdTFrenNjaC1FQ09TWVNURU0iLCJ3IjpbeyJmbiI6ImVudmZxcWUxYXk0azEtQVBMIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.sjHyxDVnFkS6oiZeEOuQkZlnrrc_TQGkySaUi0g3sw4/image"
   },
   {
-    "id": "68504630",
-    "district": "Wełnowiec",
-    "city": "Katowice",
-    "street": "ul. Jabłoniowa",
-    "price": 470000,
-    "area": 40.0,
-    "rooms": 2,
-    "adminFee": 0,
-    "condition": "Do zamieszkania",
-    "firstListed": "2026-10-08",
-    "title": "Na sprzedaż| 2 pokoje |Katowice, ul.Jabłoniowa| Idealne pod inwestycję",
-    "otodomUrl": "https://www.otodom.pl/pl/oferta/na-sprzedaz-2-pokoje-katowice-ul-jabloniowa-idealne-pod-inwestycje-ID4Drbo",
-    "olxUrl": "",
-    "thumbnail": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImF6bmFqeHBjemxsdTEtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.Vic05rf7iPTNHs0hEtFPDACAMrKg-6KjSb5mD_2JF0k/image"
-  },
-  {
     "id": "68456360",
     "district": "Wełnowiec",
     "city": "Katowice",
@@ -1726,6 +1710,22 @@
     "otodomUrl": "https://www.otodom.pl/pl/oferta/2-pokojowe-mieszkanie-44m2-balkon-bez-prowizji-ID4xdyz",
     "olxUrl": "",
     "thumbnail": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImYwbnE3bTd6dDFwNjMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.hQY3IbZpl0lLxLrvyyLUfmq3qJIqnALl5jxffpvawPE/image"
+  },
+  {
+    "id": "66997108",
+    "district": "Wełnowiec",
+    "city": "Katowice",
+    "street": "ul. Bytkowska",
+    "price": 475965,
+    "area": 45.33,
+    "rooms": 2,
+    "adminFee": 0,
+    "condition": "Do zamieszkania",
+    "firstListed": "2025-07-03",
+    "title": "2-pokojowe mieszkanie 45m2 + balkon Bez Prowizji",
+    "otodomUrl": "https://www.otodom.pl/pl/oferta/2-pokojowe-mieszkanie-45m2-balkon-bez-prowizji-ID4x70v",
+    "olxUrl": "",
+    "thumbnail": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Im5zcnB6aW84aGc4cjItRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.-LtP1DQE4qQCEuHbbac3Jaekuup0IrR5NMI51EeI5jY/image"
   },
   {
     "id": "68703953",
@@ -2084,7 +2084,7 @@
     "district": "Klimzowiec",
     "city": "Chorzów",
     "street": "ul. ks. bp. Ignacego Krasickiego",
-    "price": 409000,
+    "price": 399000,
     "area": 48.0,
     "rooms": 3,
     "adminFee": 0,
