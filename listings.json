@@ -1,5 +1,21 @@
 [
   {
+    "id": "68714881",
+    "district": "Os. Tysiąclecia",
+    "city": "Katowice",
+    "street": "ul. Mieszka I",
+    "price": 358000,
+    "area": 47.26,
+    "rooms": 2,
+    "adminFee": 0,
+    "condition": "Do zamieszkania",
+    "firstListed": "2026-12-07",
+    "title": "Dwustronne| 2 pokoje |Balkon |Przy Parku Śl. i Ucz",
+    "otodomUrl": "https://www.otodom.pl/pl/oferta/dwustronne-2-pokoje-balkon-przy-parku-sl-i-ucz-ID4EjSx",
+    "olxUrl": "",
+    "thumbnail": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjJ4enkxN3VzMHF6eTEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.kZPiUl21oIK26LOqvPGrTPAQUTvd8xLb2U4xgecdF_4/image"
+  },
+  {
     "id": "68711087",
     "district": "Os. Tysiąclecia",
     "city": "Katowice",
@@ -576,22 +592,6 @@
     "thumbnail": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjZ3Y2F1enM1eG5qZi1BUEwiLCJ3IjpbeyJmbiI6ImVudmZxcWUxYXk0azEtQVBMIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.o3tyz8TY8L2RtVrEY8ZFdlxUCaVnqd7gaaj-RoF6EYM/image"
   },
   {
-    "id": "68713508",
-    "district": "Os. Witosa",
-    "city": "Katowice",
-    "street": "",
-    "price": 319000,
-    "area": 58.0,
-    "rooms": 2,
-    "adminFee": 0,
-    "condition": "Do zamieszkania",
-    "firstListed": "2026-12-07",
-    "title": "Mieszkanie z Klimatem ! 2 pok / 58 m 2",
-    "otodomUrl": "https://www.otodom.pl/pl/oferta/mieszkanie-z-klimatem-2-pok-58-m-2-ID4Ejvo",
-    "olxUrl": "",
-    "thumbnail": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Ink0YW5oZ2E3eDEybTItRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.QQztecYNa1IBiOpZkSUTEI83nDJKeJDtZwvtjd_RjeU/image"
-  },
-  {
     "id": "68709429",
     "district": "Os. Witosa",
     "city": "Katowice",
@@ -820,7 +820,7 @@
     "district": "Os. Witosa",
     "city": "Katowice",
     "street": "ul. Macieja Rataja",
-    "price": 419000,
+    "price": 399000,
     "area": 48.7,
     "rooms": 2,
     "adminFee": 0,
@@ -958,22 +958,6 @@
     "otodomUrl": "https://www.otodom.pl/pl/oferta/gotowe-2-pokojowe-m-z-pieknym-widokiem-na-las-ID4EfEu",
     "olxUrl": "",
     "thumbnail": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjJ6Z241czBhbTVxYzEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.Rp4WqCqhqDix29TbdWHDUHce16fl3nbo35JI39xzY6k/image"
-  },
-  {
-    "id": "68691081",
-    "district": "Wełnowiec",
-    "city": "Katowice",
-    "street": "Słoneczna",
-    "price": 450000,
-    "area": 61.73,
-    "rooms": 3,
-    "adminFee": 0,
-    "condition": "Do zamieszkania",
-    "firstListed": "2026-11-30",
-    "title": "Komfortowy układ | blok po termomodernizacji",
-    "otodomUrl": "https://www.otodom.pl/pl/oferta/komfortowy-uklad-blok-po-termomodernizacji-ID4EdGF",
-    "olxUrl": "",
-    "thumbnail": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Imw2NTZvNHhhZmxqeDEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.MJMdzBe_NpzBupZIKKNzxmR7x37BPTU9NB6CKDB5UmQ/image"
   },
   {
     "id": "68690707",
@@ -1728,6 +1712,22 @@
     "thumbnail": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Im5zcnB6aW84aGc4cjItRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.-LtP1DQE4qQCEuHbbac3Jaekuup0IrR5NMI51EeI5jY/image"
   },
   {
+    "id": "66995136",
+    "district": "Wełnowiec",
+    "city": "Katowice",
+    "street": "ul. Jana Mikusińskiego",
+    "price": 472880,
+    "area": 41.12,
+    "rooms": 2,
+    "adminFee": 0,
+    "condition": "Do zamieszkania",
+    "firstListed": "2025-07-02",
+    "title": "2-pokojowe mieszkanie 41m2 + balkon",
+    "otodomUrl": "https://www.otodom.pl/pl/oferta/2-pokojowe-mieszkanie-41m2-balkon-ID4x6uI",
+    "olxUrl": "",
+    "thumbnail": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InpvMmMxc2J2NW9mcTItRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.qW8Mdtk7WwzR_raEE9WvRK3hZUZb9hYVE9JXG1x8M-Y/image"
+  },
+  {
     "id": "68703953",
     "district": "Os. Paderewskiego",
     "city": "Katowice",
@@ -1812,14 +1812,14 @@
     "district": "Os. Paderewskiego",
     "city": "Katowice",
     "street": "ul. gen. Władysława Sikorskiego",
-    "price": 432000,
+    "price": 422000,
     "area": 55.44,
     "rooms": 3,
     "adminFee": 0,
     "condition": "Do zamieszkania",
     "firstListed": "2026-11-23",
-    "title": "Oś Paderewskiego 3 niezależne pokoje, do remontu",
-    "otodomUrl": "https://www.otodom.pl/pl/oferta/os-paderewskiego-3-niezalezne-pokoje-do-remontu-ID4E7o6",
+    "title": "3 rozkładowe pokoje/ świetna lokalizacja-Oś. Paderewskiego/ do remontu",
+    "otodomUrl": "https://www.otodom.pl/pl/oferta/3-rozkladowe-pokoje-swietna-lokalizacja-os-paderewskiego-do-remontu-ID4E7o6",
     "olxUrl": "",
     "thumbnail": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImRoZTh3aTM4bHN4aTEtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.m33MS6HcGpgXB2DZsyFMCrCygOK2mO0lfXZZdPeOzmY/image"
   },
@@ -1965,7 +1965,7 @@
     "title": "Klimzowiec |ul.Gałeczki | 2 pokoje z balkonem w falowcu.",
     "otodomUrl": "https://www.otodom.pl/pl/oferta/klimzowiec-ul-galeczki-2-pokoje-z-balkonem-w-falowcu-ID4E8DK",
     "olxUrl": "",
-    "thumbnail": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImRmZGt6aDE3cHl5cC1BUEwiLCJ3IjpbeyJmbiI6ImVudmZxcWUxYXk0azEtQVBMIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.XXMTAzeewuFmbhh-G_1UYxRag8COZSejA1-oJve4tLw/image"
+    "thumbnail": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjF5Ynh0dm42b3pqMi1BUEwiLCJ3IjpbeyJmbiI6ImVudmZxcWUxYXk0azEtQVBMIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.gAh0Azc6YnYQVpNLjFa2Q1XsZ73Te0fWyqveGGwShRM/image"
   },
   {
     "id": "68661381",
