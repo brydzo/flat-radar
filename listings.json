@@ -1,5 +1,21 @@
 [
   {
+    "id": "68711087",
+    "district": "Os. Tysiąclecia",
+    "city": "Katowice",
+    "street": "ul. Tysiąclecia",
+    "price": 479000,
+    "area": 61.0,
+    "rooms": 3,
+    "adminFee": 0,
+    "condition": "Do zamieszkania",
+    "firstListed": "2026-12-07",
+    "title": "3 pokoje z balkonem na Osiedlu Tysiąclecia",
+    "otodomUrl": "https://www.otodom.pl/pl/oferta/3-pokoje-z-balkonem-na-osiedlu-tysiaclecia-ID4EiTl",
+    "olxUrl": "",
+    "thumbnail": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InF4dTUweGpxZ2I2ZTMtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.VG3fGBLp0vkCUYDsSIj2z2KV6FUavXKrRJ-otGFhYgc/image"
+  },
+  {
     "id": "68691327",
     "district": "Os. Tysiąclecia",
     "city": "Katowice",
@@ -675,7 +691,7 @@
     "id": "68695227",
     "district": "Os. Witosa",
     "city": "Katowice",
-    "street": "ul. Obroki",
+    "street": "ul. Wincentego Witosa",
     "price": 459000,
     "area": 48.0,
     "rooms": 2,
@@ -1245,7 +1261,7 @@
     "title": "2 pokoje | Winda | Balkon",
     "otodomUrl": "https://www.otodom.pl/pl/oferta/2-pokoje-winda-balkon-ID4E57U",
     "olxUrl": "",
-    "thumbnail": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImhibWVqYjVzcHF3NTEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.YZ7o_hSdP3tN3oJQ4MSFVqRV6qhnlDp-6U4y9ODgdrI/image"
+    "thumbnail": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImlxazJidHpnazBxOTEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.qmt8nqFXh1y1d7jKrLg4QKBt3Zn8NrSSdWFokRkZJzQ/image"
   },
   {
     "id": "68658029",
