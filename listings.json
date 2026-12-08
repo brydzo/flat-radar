@@ -1,5 +1,21 @@
 [
   {
+    "id": "68716031",
+    "district": "Os. Tysiąclecia",
+    "city": "Katowice",
+    "street": "Chorzowska 214",
+    "price": 399000,
+    "area": 44.61,
+    "rooms": 2,
+    "adminFee": 0,
+    "condition": "Do zamieszkania",
+    "firstListed": "2026-12-08",
+    "title": "4 Wieże Mieszkanie z Antresolą",
+    "otodomUrl": "https://www.otodom.pl/pl/oferta/4-wieze-mieszkanie-z-antresola-ID4Ekb5",
+    "olxUrl": "",
+    "thumbnail": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Imt5ZzlmNHpqYjJlczEtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.tmp0oZ5tKp1MnM1JknlzDvbvuhI221kMVRF9FMPP_HY/image"
+  },
+  {
     "id": "68714881",
     "district": "Os. Tysiąclecia",
     "city": "Katowice",
@@ -13,7 +29,7 @@
     "title": "Dwustronne| 2 pokoje| Balkon |obok Parku",
     "otodomUrl": "https://www.otodom.pl/pl/oferta/dwustronne-2-pokoje-balkon-obok-parku-ID4EjSx",
     "olxUrl": "",
-    "thumbnail": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImxjMjJyaTd2YXIyYTEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.FozP_zcfxRR8brkuK24krmdOsjsLxxJRiy_-gZaKbN4/image"
+    "thumbnail": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjNrcGprcndweDRhbzItRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.NZyQ1caoyv4uO8iBuql5R1Jy-vPJgS2ghGmaHQr1WuU/image"
   },
   {
     "id": "68711087",
@@ -221,7 +237,7 @@
     "title": "Tysiąclecia 90 - 62m - trzy pokoje. Wyremontuj po swojemu",
     "otodomUrl": "https://www.otodom.pl/pl/oferta/tysiaclecia-90-62m-trzy-pokoje-wyremontuj-po-swojemu-ID4DYMH",
     "olxUrl": "",
-    "thumbnail": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InF2a3JqbW5hYmN3NDMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.hjdoQmF6ziWmenYaMSWYh2NN2Pj8FZp16_CqLr0LOkw/image"
+    "thumbnail": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImJ3YnA4Z2R2cnNvdzItRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.uwk_bF6qFfK0AdoOO0eJHa_8Qn1Z-5L2UB7lVaKqVbY/image"
   },
   {
     "id": "68622662",
