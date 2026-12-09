@@ -1,5 +1,21 @@
 [
   {
+    "id": "68720945",
+    "district": "Os. Tysiąclecia",
+    "city": "Katowice",
+    "street": "ul. Ułańska",
+    "price": 470000,
+    "area": 62.1,
+    "rooms": 3,
+    "adminFee": 0,
+    "condition": "Do zamieszkania",
+    "firstListed": "2026-12-09",
+    "title": "Katowice Os. Tysiaclecia -3 pokoje, 470 tys zł",
+    "otodomUrl": "https://www.otodom.pl/pl/oferta/katowice-os-tysiaclecia-3-pokoje-470-tys-zl-ID4Elsl",
+    "olxUrl": "",
+    "thumbnail": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Imk0MDExb3IwaTh4NDItQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.HXZjkAEqr4kQYJjvcuQ9IYLHEBV0uEccAb57zU-PhrI/image"
+  },
+  {
     "id": "68716031",
     "district": "Os. Tysiąclecia",
     "city": "Katowice",
@@ -782,22 +798,6 @@
     "otodomUrl": "https://www.otodom.pl/pl/oferta/duze-dwa-pokoje-os-witosa-ID4DVjJ",
     "olxUrl": "",
     "thumbnail": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImE3Y3VjNjF6YjRhei1FQ09TWVNURU0iLCJ3IjpbeyJmbiI6ImVudmZxcWUxYXk0azEtQVBMIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.9eQUnhk5VzUdVkt3WRpuDkw7ka0Uwu5e_XRl8Byhx0g/image"
-  },
-  {
-    "id": "68615337",
-    "district": "Os. Witosa",
-    "city": "Katowice",
-    "street": "",
-    "price": 249000,
-    "area": 45.0,
-    "rooms": 3,
-    "adminFee": 0,
-    "condition": "Do zamieszkania",
-    "firstListed": "2026-11-09",
-    "title": "Sprzedam Inwestycyjne 3 POK mieszkanie",
-    "otodomUrl": "https://www.otodom.pl/pl/oferta/sprzedam-inwestycyjne-3-pok-mieszkanie-ID4DTYZ",
-    "olxUrl": "",
-    "thumbnail": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Im1pMHowaTBmZGI4bjMtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.wP2O25QKYuacTAyN0AYeWIONqRUTRNTlqFwiE4Nrr0Q/image"
   },
   {
     "id": "68615059",
@@ -1780,7 +1780,7 @@
     "district": "Os. Paderewskiego",
     "city": "Katowice",
     "street": "Sowińskiego",
-    "price": 408800,
+    "price": 407800,
     "area": 49.9,
     "rooms": 3,
     "adminFee": 0,
