@@ -816,6 +816,38 @@
     "thumbnail": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjFhb2VpZGxkNDF3cy1BUEwiLCJ3IjpbeyJmbiI6ImVudmZxcWUxYXk0azEtQVBMIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.PZfZNIE0A4nsGvaFc-fJ4D7O5Uu5Pk9TBV-SkYi75p0/image"
   },
   {
+    "id": "68732049",
+    "district": "Wełnowiec",
+    "city": "Katowice",
+    "street": "al. Owocowa",
+    "price": 445685,
+    "area": 40.96,
+    "rooms": 2,
+    "adminFee": 0,
+    "condition": "Do zamieszkania",
+    "firstListed": "2026-12-13",
+    "title": "Rewitalizowana, nowoczesna i prestiżowa dzielnica",
+    "otodomUrl": "https://www.otodom.pl/pl/oferta/rewitalizowana-nowoczesna-i-prestizowa-dzielnica-ID4Eolr",
+    "olxUrl": "",
+    "thumbnail": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjNsNmxleGZsNWlxcS1FQ09TWVNURU0iLCJ3IjpbeyJmbiI6ImVudmZxcWUxYXk0azEtQVBMIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.9xX1KX0cC1Ygk5K9505Dc7fdM08t_vzeb9S3bqchKQI/image"
+  },
+  {
+    "id": "68732045",
+    "district": "Wełnowiec",
+    "city": "Katowice",
+    "street": "al. Owocowa",
+    "price": 461198,
+    "area": 40.99,
+    "rooms": 2,
+    "adminFee": 0,
+    "condition": "Do zamieszkania",
+    "firstListed": "2026-12-13",
+    "title": "Rewitalizowana, nowoczesna i prestiżowa dzielnica",
+    "otodomUrl": "https://www.otodom.pl/pl/oferta/rewitalizowana-nowoczesna-i-prestizowa-dzielnica-ID4Eoln",
+    "olxUrl": "",
+    "thumbnail": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImI3b3hvYWxrMHdieTItRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.adcZfUCbvIjF6JTdi8EA-fmdUzNnl0oXm1cd0k_mf-w/image"
+  },
+  {
     "id": "68727671",
     "district": "Wełnowiec",
     "city": "Katowice",
@@ -1646,22 +1678,6 @@
     "otodomUrl": "https://www.otodom.pl/pl/oferta/2-pok-apartament-miejsce-parkingowe-ID4yAfH",
     "olxUrl": "",
     "thumbnail": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InlkamZiZjNqaTF2NzMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.U11e94dXKq1jop9JP2aWXANI7GvwVn5-uzLujJ5De6A/image"
-  },
-  {
-    "id": "67022283",
-    "district": "Wełnowiec",
-    "city": "Katowice",
-    "street": "Józefowska 23",
-    "price": 444501,
-    "area": 44.01,
-    "rooms": 2,
-    "adminFee": 0,
-    "condition": "Do zamieszkania",
-    "firstListed": "2025-07-10",
-    "title": "2-pokojowe mieszkanie 44m2 + balkon Bez Prowizji",
-    "otodomUrl": "https://www.otodom.pl/pl/oferta/2-pokojowe-mieszkanie-44m2-balkon-bez-prowizji-ID4xdyz",
-    "olxUrl": "",
-    "thumbnail": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImYwbnE3bTd6dDFwNjMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.hQY3IbZpl0lLxLrvyyLUfmq3qJIqnALl5jxffpvawPE/image"
   },
   {
     "id": "68727985",
