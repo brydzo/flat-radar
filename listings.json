@@ -1,5 +1,21 @@
 [
   {
+    "id": "68739481",
+    "district": "Os. Tysiąclecia",
+    "city": "Katowice",
+    "street": "ul. Tysiąclecia",
+    "price": 437000,
+    "area": 47.2,
+    "rooms": 2,
+    "adminFee": 0,
+    "condition": "Do zamieszkania",
+    "firstListed": "2026-12-15",
+    "title": "Katowice | Tysiąclecie | 2 Pok | Nowoczesne mieszkanie z klimatyzacją|",
+    "otodomUrl": "https://www.otodom.pl/pl/oferta/katowice-tysiaclecie-2-pok-nowoczesne-mieszkanie-z-klimatyzacja-ID4Eqhj",
+    "olxUrl": "",
+    "thumbnail": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjVxY2Fxenk5NzMzdzMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.Gyn2iGcw0al2FGGh5R_zT6hNhfor2x3EJF98u7ctc5w/image"
+  },
+  {
     "id": "68720945",
     "district": "Os. Tysiąclecia",
     "city": "Katowice",
