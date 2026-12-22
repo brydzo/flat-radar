@@ -1,5 +1,21 @@
 [
   {
+    "id": "68756779",
+    "district": "Os. Tysiąclecia",
+    "city": "Katowice",
+    "street": "ul. Zawiszy Czarnego",
+    "price": 388000,
+    "area": 40.9,
+    "rooms": 2,
+    "adminFee": 0,
+    "condition": "Do zamieszkania",
+    "firstListed": "2026-12-22",
+    "title": "2 pokoje z balkonem przy Parku Śląskim",
+    "otodomUrl": "https://www.otodom.pl/pl/oferta/2-pokoje-z-balkonem-przy-parku-slaskim-ID4EuMj",
+    "olxUrl": "",
+    "thumbnail": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjExNnc4d3R5ejBwOTItQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.zRZQUXxT82FDntcQJK3FIoSweTMHz02t25gBxMKHyqY/image"
+  },
+  {
     "id": "68755732",
     "district": "Os. Tysiąclecia",
     "city": "Katowice",
