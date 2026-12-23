@@ -515,7 +515,7 @@
     "id": "68757775",
     "district": "Os. Witosa",
     "city": "Katowice",
-    "street": "",
+    "street": "ul. Władysława Grabskiego",
     "price": 410000,
     "area": 55.85,
     "rooms": 3,
@@ -1662,22 +1662,6 @@
     "otodomUrl": "https://www.otodom.pl/pl/oferta/komfortowe-i-przestronne-mieszkanie-3-pokoje-na-osiedlu-paderewskiego-ID4E9lV",
     "olxUrl": "",
     "thumbnail": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjU5MWl2eGU0YWszMy1BUEwiLCJ3IjpbeyJmbiI6ImVudmZxcWUxYXk0azEtQVBMIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.dQ8ZSh0hEUlJ4u1WYXGrGNAF6lRwRN0Zy_Y8XnYesBc/image"
-  },
-  {
-    "id": "68666866",
-    "district": "Os. Paderewskiego",
-    "city": "Katowice",
-    "street": "ul. gen. Władysława Sikorskiego",
-    "price": 422000,
-    "area": 55.44,
-    "rooms": 3,
-    "adminFee": 0,
-    "condition": "Do zamieszkania",
-    "firstListed": "2026-11-23",
-    "title": "3 rozkładowe pokoje/ świetna lokalizacja-Oś. Paderewskiego/ do remontu",
-    "otodomUrl": "https://www.otodom.pl/pl/oferta/3-rozkladowe-pokoje-swietna-lokalizacja-os-paderewskiego-do-remontu-ID4E7o6",
-    "olxUrl": "",
-    "thumbnail": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImRoZTh3aTM4bHN4aTEtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.Ygw50IbQuF57JBvM_75WQNXuslGW4NrNJZl334ADm2s/image"
   },
   {
     "id": "68600772",
