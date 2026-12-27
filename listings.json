@@ -320,6 +320,22 @@
     "thumbnail": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Im5ibTRocXdjYThlcDEtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.IAuV9QsQep4gyUF3XsL8DMhjD39S6bEW-STDevPfr6M/image"
   },
   {
+    "id": "68520655",
+    "district": "Os. Tysiąclecia",
+    "city": "Katowice",
+    "street": "ul. Piastów",
+    "price": 409000,
+    "area": 51.0,
+    "rooms": 2,
+    "adminFee": 0,
+    "condition": "Do zamieszkania",
+    "firstListed": "2026-10-13",
+    "title": "Bez pośredników Mieszkanie 2-pokojowe Piękny widok",
+    "otodomUrl": "https://www.otodom.pl/pl/oferta/bez-posrednikow-mieszkanie-2-pokojowe-piekny-widok-ID4DwlR",
+    "olxUrl": "",
+    "thumbnail": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImFsbTd1OGthMnFvbjMtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.cFK-jBlq6dF2v45uXMVO8a26EK_PoQgPvJntv3-W9TY/image"
+  },
+  {
     "id": "68513607",
     "district": "Os. Tysiąclecia",
     "city": "Katowice",
@@ -494,6 +510,22 @@
     "otodomUrl": "https://www.otodom.pl/pl/oferta/trzypokojowe-mieszkanie-na-sprzedaz-osiedle-tysiaclecia-60m2-ID4B4yz",
     "olxUrl": "",
     "thumbnail": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InE2dWNuMDE2ZWszOC1BUEwiLCJ3IjpbeyJmbiI6ImVudmZxcWUxYXk0azEtQVBMIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.cBccTtD2J759zKqn4iP9qFdrIxaTNgzTb3qvn1p0AII/image"
+  },
+  {
+    "id": "68761880",
+    "district": "Os. Witosa",
+    "city": "Katowice",
+    "street": "ul. Macieja Rataja",
+    "price": 469000,
+    "area": 60.0,
+    "rooms": 3,
+    "adminFee": 0,
+    "condition": "Do zamieszkania",
+    "firstListed": "2026-12-27",
+    "title": "Sprzedaż os Witosa Katowice 3 pok 60m 2p winda balkon",
+    "otodomUrl": "https://www.otodom.pl/pl/oferta/sprzedaz-os-witosa-katowice-3-pok-60m-2p-winda-balkon-ID4Ev6A",
+    "olxUrl": "",
+    "thumbnail": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InlkZ2hlZ29ldzJvcTEtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.HRbdn8Da4YHRwnPn1EUBYokSrA1VZg3CG7xByisOzcg/image"
   },
   {
     "id": "68757775",
@@ -1780,7 +1812,7 @@
     "district": "Klimzowiec",
     "city": "Chorzów",
     "street": "Wiosenna 18",
-    "price": 370000,
+    "price": 359000,
     "area": 43.6,
     "rooms": 2,
     "adminFee": 0,
