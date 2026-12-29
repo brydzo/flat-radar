@@ -101,7 +101,7 @@
     "city": "Katowice",
     "street": "ul. Mieszka I",
     "price": 358000,
-    "area": 47.26,
+    "area": 49.16,
     "rooms": 2,
     "adminFee": 0,
     "condition": "Do zamieszkania",
@@ -109,7 +109,7 @@
     "title": "Dwustronne| 2 pokoje| Balkon |obok Parku",
     "otodomUrl": "https://www.otodom.pl/pl/oferta/dwustronne-2-pokoje-balkon-obok-parku-ID4EjSx",
     "olxUrl": "",
-    "thumbnail": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjN0MjgxOWhkeW94di1FQ09TWVNURU0iLCJ3IjpbeyJmbiI6ImVudmZxcWUxYXk0azEtQVBMIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.Omk9wO5F5RfNU7QJ8u6z7FOBQDLADrU-RTXu_nikfH8/image"
+    "thumbnail": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImNmNjFzcHR5cHl5ODItRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.CiAM6Ijj5__p-X0b-XeDORljIGoqEBJjBZyCj43YfgQ/image"
   },
   {
     "id": "68711087",
@@ -709,7 +709,7 @@
     "city": "Katowice",
     "street": "ul. Macieja Rataja",
     "price": 399000,
-    "area": 48.7,
+    "area": 49.0,
     "rooms": 2,
     "adminFee": 0,
     "condition": "Do zamieszkania",
@@ -861,7 +861,7 @@
     "title": "2 niezależne pokoje z balkonem | Blisko Parku Śląskiego",
     "otodomUrl": "https://www.otodom.pl/pl/oferta/2-niezalezne-pokoje-z-balkonem-blisko-parku-slaskiego-ID4ErgJ",
     "olxUrl": "",
-    "thumbnail": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjVsbTV6bWkyejlteTItRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.DMntlkQpTmQZGDrUEgjRZRhis8e4wqaMgMTaB-JpO1E/image"
+    "thumbnail": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjY2MHRoZGJmcGQ0djEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.cQa_pWhzzvydZc4-L7j3kpF1yCFx97Qw4vHxWtucuDU/image"
   },
   {
     "id": "68736115",
@@ -1024,22 +1024,6 @@
     "thumbnail": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjlyazJxYm9reW85ejEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.ISaI1djLSOrlEpaHt0yMTGdl9SYqCakKFCg01qVPnIs/image"
   },
   {
-    "id": "68686522",
-    "district": "Wełnowiec",
-    "city": "Katowice",
-    "street": "ul. Owocowa",
-    "price": 430000,
-    "area": 40.0,
-    "rooms": 2,
-    "adminFee": 0,
-    "condition": "Do zamieszkania",
-    "firstListed": "2026-11-29",
-    "title": "PARKING W CENIE|2 pokoje z ogródkiem|Umów spotkanie|Bezpośrednio",
-    "otodomUrl": "https://www.otodom.pl/pl/oferta/parking-w-cenie2-pokoje-z-ogrodkiemumow-spotkaniebezposrednio-ID4Ecw8",
-    "olxUrl": "",
-    "thumbnail": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjZrNWQ5ZmE5eXczNDEtQVBMIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.B95aSUwwMnrLs9kJAc5hXogRVdUugh4UwBag5CIyIMM/image"
-  },
-  {
     "id": "68681487",
     "district": "Wełnowiec",
     "city": "Katowice",
@@ -1165,7 +1149,7 @@
     "title": "Gotowe 2 Pok/Otoczenie Park Śląski i Las",
     "otodomUrl": "https://www.otodom.pl/pl/oferta/gotowe-2-pok-otoczenie-park-slaski-i-las-ID4DVpK",
     "olxUrl": "",
-    "thumbnail": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjZvcnA3NmEwYXhmYTItRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.-mJd-FkT2uWUTx3ywEM7Lyf8CEebl5DMgFdDUcQHnrw/image"
+    "thumbnail": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InIzZ2Ixbzg0cmdnaTItRUNPU1lTVEVNIiwidyI6W3siZm4iOiJlbnZmcXFlMWF5NGsxLUFQTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0._xQJDxUhmMgfPpZZ52dE6Xzcn_PLolM_EPIGvWqkqo4/image"
   },
   {
     "id": "68610882",
@@ -1620,7 +1604,7 @@
     "district": "Os. Paderewskiego",
     "city": "Katowice",
     "street": "Sowińskiego",
-    "price": 407800,
+    "price": 398500,
     "area": 49.9,
     "rooms": 3,
     "adminFee": 0,
